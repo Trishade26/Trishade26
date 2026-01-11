@@ -34,7 +34,7 @@
 ---
 
 ## 📌 Featured Projects  
-- 🏦 **Saras legal ** – End-to-end ML pipeline  
+- 🏦 **Saras-legal-website ** – HTML + CSS 
 - 🩺 **Diabetes Prediction System** – Logistic Regression & KNN  
 - 📈 **Sales & Customer Analysis Dashboards** – Tableau & Power BI  
 - 🌐 **Web Data Scraping & Analysis** – Python + Excel Reporting
@@ -52,8 +52,8 @@
 ---
 
 ## 📫 Connect With Me  
-- 💼 **LinkedIn:** [https://www.linkedin.com/in/your-linkedin-username](https://www.linkedin.com/in/your-linkedin-username)  
-- 📧 **Email:** your-email@example.com  
+- 💼 **LinkedIn:** [[https://www.linkedin.com/in/trishade-de]((https://www.linkedin.com/in/trisha-de ))  
+- 📧 **Email:** trishade2606@gmail.com
 
 ---
 
