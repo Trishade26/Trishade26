@@ -34,10 +34,11 @@
 ---
 
 ## 📌 Featured Projects  
-- 🏦 **Bank Customer Churn Prediction** – End-to-end ML pipeline  
+- 🏦 **Saras legal ** – End-to-end ML pipeline  
 - 🩺 **Diabetes Prediction System** – Logistic Regression & KNN  
 - 📈 **Sales & Customer Analysis Dashboards** – Tableau & Power BI  
-- 🌐 **Web Data Scraping & Analysis** – Python + Excel Reporting  
+- 🌐 **Web Data Scraping & Analysis** – Python + Excel Reporting
+- 🍕 **Pizza_sales – SQL + Tableau 
 
 👉 Check out my repositories to explore more!
 
